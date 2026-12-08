@@ -1,0 +1,27 @@
+
+# Java build files
+backend/target/
+*.class
+
+# React dependencies and build files
+Frontend/node_modules/
+Frontend/dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local database configuration
+backend/src/main/resources/application.properties
+
+# IDE files
+.classpath
+.project
+.settings/
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
