@@ -1,94 +1,35 @@
 # 🎵 Raga Recorder
 
-**A Music Recording and Management Application**
+### A Smart Music Recording and Practice Application
 
-Raga Recorder is a web-based application designed for music lovers and singing enthusiasts. It provides a platform to explore music, play songs, record singing performances, and manage personal recordings in one place.
+Raga Recorder is a music application designed for music lovers and aspiring singers to record, listen to, organize, and manage their singing practice in one place. It provides a simple and user-friendly experience to make music practice convenient and enjoyable.
 
 ## ✨ Features
 
-- 🔐 User Registration and Login
-- 🎶 Music Playback
-- 🎤 Personal Singing Recordings
-- 📂 My Recordings – Manage recorded songs
-- 👤 User Profile Management
-- ⚙️ Settings and Account Management
-- 🎨 User-friendly and responsive interface
+- **User Registration:** Create a personal account.
+- **User Login:** Access your account.
+- **Dashboard:** Navigate through application features.
+- **My Recordings:** Access and organize recorded music.
+- **Music Playback:** Listen to recorded songs.
+- **My Profile:** Manage personal information.
+- **Settings:** Manage application preferences.
+- **User-Friendly Interface:** Simple, attractive and intuitive design.
 
-## 🛠️ Tech Stack
+## 🛠️ Technologies Used
 
-**Frontend**
 - React.js
 - HTML5
 - CSS3
 - JavaScript
-
-**Backend (Development in Progress)**
 - Java
 - Spring Boot
-- REST APIs
-
-**Database (Planned Integration)**
-- MySQL
 - Spring Data JPA
 - Hibernate
+- MySQL
 
-## 📁 Project Structure
+## 🎯 Project Objective
 
-```text
-RagaRecorder/
-│
-├── Frontend/
-│   ├── public/
-│   ├── src/
-│   ├── package.json
-│   └── README.md
-│
-└── Backend/
-    └── Spring Boot Application
-```
-
-## 🚀 Getting Started
-
-### Prerequisites
-- Node.js
-- npm
-- Visual Studio Code
-
-### Installation
-
-1. Clone the repository:
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
-
-2. Navigate to the frontend:
-
-```bash
-cd RagaRecorder/Frontend
-```
-
-3. Install dependencies:
-
-```bash
-npm install
-```
-
-4. Start the development server:
-
-```bash
-npm run dev
-```
-
-5. Open the local URL displayed in your terminal.
-
-## 🎯 Project Goal
-
-The goal of Raga Recorder is to create a dedicated platform for singing enthusiasts to enjoy music and maintain their personal singing recordings through a simple and accessible interface.
-
-## 📌 Project Status
-
-Frontend development is in progress. Backend integration, database connectivity, and deployment are planned.
+The objective of Raga Recorder is to provide a convenient digital platform for singers to practice music, record their singing, listen to recordings, and manage their musical journey in one place.
 
 ## 👩‍💻 Developer
 
@@ -96,8 +37,6 @@ Frontend development is in progress. Backend integration, database connectivity,
 
 Computer Science and Engineering
 
-Interested in Java Development, Full Stack Development, and Building Real-World Applications.
-
 ---
 
-⭐ If you find this project interesting, feel free to explore the repository!
+*Raga Recorder – Practice, Record, Listen, and Improve!* 🎶
